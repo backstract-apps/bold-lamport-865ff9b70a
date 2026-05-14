@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bold-lamport-865ff9b70a-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: bold-lamport-865ff9b70a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
